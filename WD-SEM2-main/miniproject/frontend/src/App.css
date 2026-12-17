@@ -1,0 +1,520 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+    background: #f5f7fa;
+    color: #1f2937;
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   APP
+========================================= */
+
+.app {
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+    height: 72px;
+    background: white;
+    border-bottom: 1px solid #e5e7eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo-icon {
+    width: 38px;
+    height: 38px;
+
+    background: #111827;
+    color: white;
+
+    border-radius: 9px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 700;
+    font-size: 18px;
+}
+
+
+.logo h1 {
+    margin: 0;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+.logo p {
+    margin: 2px 0 0;
+
+    font-size: 12px;
+    color: #6b7280;
+}
+
+
+.server-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 13px;
+    color: #4b5563;
+}
+
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+
+    background: #22c55e;
+
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container {
+    width: min(900px, 92%);
+
+    margin: 45px auto;
+}
+
+
+/* =========================================
+   PAGE HEADING
+========================================= */
+
+.page-heading {
+    margin-bottom: 28px;
+}
+
+
+.page-heading h2 {
+    margin: 0;
+
+    font-size: 30px;
+    letter-spacing: -0.5px;
+}
+
+
+.page-heading p {
+    margin-top: 8px;
+
+    color: #6b7280;
+    font-size: 15px;
+}
+
+
+/* =========================================
+   CARDS
+========================================= */
+
+.file-card,
+.content-card {
+    background: white;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+
+    margin-bottom: 20px;
+}
+
+
+.card-header,
+.content-header {
+    margin-bottom: 22px;
+}
+
+
+.card-header h3,
+.content-header h3 {
+    margin: 0;
+
+    font-size: 17px;
+}
+
+
+.card-header p,
+.content-header p {
+    margin: 5px 0 0;
+
+    font-size: 13px;
+
+    color: #6b7280;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    color: #374151;
+}
+
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 8px;
+
+    padding: 11px 13px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #111827;
+
+    box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.06);
+}
+
+
+.input-group textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.actions {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+
+    margin-top: 25px;
+}
+
+
+.btn {
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 11px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.btn span {
+    margin-right: 6px;
+}
+
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+
+/* Create */
+
+.create {
+    background: #111827;
+    color: white;
+}
+
+
+.create:hover {
+    background: #1f2937;
+}
+
+
+/* Read */
+
+.read {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+
+.read:hover {
+    background: #e5e7eb;
+}
+
+
+/* Append */
+
+.append {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+
+.append:hover {
+    background: #e5e7eb;
+}
+
+
+/* Delete */
+
+.delete {
+    background: #fff1f2;
+    color: #dc2626;
+}
+
+
+.delete:hover {
+    background: #ffe4e6;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.message {
+    padding: 12px 15px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    margin-bottom: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.message.success {
+    background: #ecfdf5;
+
+    color: #047857;
+
+    border: 1px solid #a7f3d0;
+}
+
+
+.message.error {
+    background: #fff1f2;
+
+    color: #be123c;
+
+    border: 1px solid #fecdd3;
+}
+
+
+/* =========================================
+   EDITOR
+========================================= */
+
+.editor {
+    min-height: 230px;
+
+    background: #111827;
+
+    border-radius: 9px;
+
+    overflow: auto;
+
+    position: relative;
+}
+
+
+.editor pre {
+    margin: 0;
+
+    padding: 22px;
+
+    color: #e5e7eb;
+
+    font-family: "Consolas", "Courier New", monospace;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+
+    word-break: break-word;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.empty-state {
+    position: absolute;
+
+    inset: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+.empty-icon {
+    font-size: 35px;
+
+    color: #6b7280;
+
+    margin-bottom: 10px;
+}
+
+
+.empty-state h4 {
+    margin: 0;
+
+    color: #e5e7eb;
+
+    font-size: 15px;
+}
+
+
+.empty-state p {
+    margin: 7px 20px 0;
+
+    color: #9ca3af;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    width: min(900px, 92%);
+
+    margin: 50px auto 25px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #9ca3af;
+
+    font-size: 12px;
+
+    border-top: 1px solid #e5e7eb;
+
+    padding-top: 18px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 0 4%;
+    }
+
+    .server-status {
+        display: none;
+    }
+
+    .container {
+        margin: 30px auto;
+    }
+
+    .page-heading h2 {
+        font-size: 25px;
+    }
+
+    .actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .file-card,
+    .content-card {
+        padding: 18px;
+    }
+
+    .actions {
+        grid-template-columns: 1fr;
+    }
+
+}

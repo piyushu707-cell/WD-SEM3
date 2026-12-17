@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "user 2",
+      "address": "IIT"
+    },
+    {
+      "id": "LRTzVJ1ZH3E",
+      "name": "Mohit Yadav",
+      "address": "ABES"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

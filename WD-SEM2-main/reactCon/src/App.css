@@ -1,0 +1,38 @@
+.container {
+    width: 600px;
+    margin: 40px auto;
+    font-family: Arial;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.student-card {
+    border: 1px solid gray;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
